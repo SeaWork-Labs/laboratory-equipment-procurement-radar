@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "实验室设备招投标商机查询"
+display_name_en: "Laboratory Equipment Tender Opportunity Search"
+short_description: "发现实验室设备招投标线索并依据公告核验设备类别、参数与采购范围"
+description: "查询分析检测、样品处理、培养温控、安全防护及实验室配套设备公告；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $laboratory-equipment-procurement-radar 查找实验室设备招投标线索，并按公告核验设备类别、技术参数、配置和采购阶段。"
+examples_zh:
+  - "查全国近30天实验室设备采购公告，先看第1页。"
+  - "查江苏实验室设备项目，区分分析仪器、样品处理设备和实验室配套。"
+  - "分析近6个月实验室设备招投标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide laboratory equipment procurement notices from the past 30 days, starting with page one."
+  - "Find laboratory equipment projects in Jiangsu, distinguishing analytical instruments, sample-preparation equipment and laboratory support systems."
+  - "Analyze the regional distribution of laboratory equipment tender notices over six months, stating sample limits."
+interface:
+  display_name: "实验室设备招投标商机查询"
+  short_description: "发现实验室设备招投标线索并依据公告核验设备类别、参数与采购范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $laboratory-equipment-procurement-radar 查找并核验实验室设备招投标商机。"
